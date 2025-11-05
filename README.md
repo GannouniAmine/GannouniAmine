@@ -1,9 +1,3 @@
-<!--
-💡 Pour que ce README s'affiche sur ton profil GitHub :
-1️⃣ Crée un dépôt nommé exactement comme ton nom d'utilisateur GitHub.
-2️⃣ Ajoute ce fichier en tant que README.md à la racine du repo.
--->
-
 <h1 align="center">👋 Salut, je suis Mohamed Amine Gannouni</h1>
 
 <h3 align="center">🎓 Étudiant en Génie Logiciel à l'École Nationale des Sciences de l'Informatique (ENSI)</h3>
@@ -53,14 +47,6 @@
   <img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/>
-</p>
-
----
-
-### 📈 Statistiques GitHub
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohamedamine-gannouni&show_icons=true&theme=tokyonight" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedamine-gannouni&layout=compact&theme=tokyonight" height="165">
 </p>
 
 ---
